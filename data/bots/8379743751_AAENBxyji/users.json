@@ -1,0 +1,24 @@
+{
+  "7903688837": {
+    "user_id": 7903688837,
+    "username": "Mamatov_ads",
+    "full_name": "Ozodbek",
+    "blocked": false,
+    "joined": "2026-03-19T15:07:00.050373",
+    "pending_location": {
+      "keyword": "Qayerdasan",
+      "requested_at": "2026-03-19T16:00:37.343854"
+    }
+  },
+  "7603786128": {
+    "user_id": 7603786128,
+    "username": "GarajHub_admin",
+    "full_name": "Ozodbek",
+    "blocked": false,
+    "joined": "2026-03-19T15:07:22.217991",
+    "pending_location": {
+      "keyword": "Qayerdasan",
+      "requested_at": "2026-03-19T15:57:53.119917"
+    }
+  }
+}
